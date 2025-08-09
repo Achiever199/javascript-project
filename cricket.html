@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat Ball Stump game</title>
+    <style>
+        body{
+            text-align: center;
+            background-image: url(stad.jpg);
+            background-size: cover;
+        }
+        h1{
+            margin: 250px;
+            padding :20px;
+            font-size: 52px;
+            font-style: italic;
+            text-decoration: underline double;
+
+        } 
+        
+        h2{
+          font-size: 30px;
+        }
+
+
+
+        .b{
+            font-size :52px;
+            padding:25px;
+            margin:25px;
+        }
+
+        #bat{
+            background-image: url(bat.jpg);
+            background-size: cover;
+            
+        }
+
+        #Ball{
+            background-image:url(ball.jpg);
+            background-size: cover;
+        }
+
+        #stump{
+            background-image: url(cricket-stump.jpg);
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bat Ball Stump game</h1>
+
+    <h2>Choose the one???</h2>
+    <button onclick="
+    console.log('you have chosen bat');
+    let randomNumber = Math.random() *3;
+    let ComputerChoice;
+    if(randomNumber >0 && randomNumber<=1){
+         ComputerChoice = 'Bat';
+    }
+    else if(randomNumber >1 && randomNumber<=2){
+         ComputerChoice ='Ball';
+        // console.log('Computer choice is ball');
+    }
+    else{
+         ComputerChoice = 'stump';
+        // console.og('Computer choice is stump');
+    }
+    //console.log(`Computer choice is ${ComputerChoice}`);
+
+    let resultMsg;
+    if(ComputerChoice ==='Ball'){
+        resultMsg = 'User won'
+    }
+    else if(ComputerChoice ==='Bat'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice ==='stump'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen Bat.Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    
+    
+    
+    " class="b" id ="bat">Bat</button>
+    <button onclick="
+    console.log('you have chosen ball');
+     randomNumber = Math.random() *3;
+     ComputerChoice;
+    if(randomNumber >0 && randomNumber<=1){
+         ComputerChoice = 'Bat';
+    }
+    else if(randomNumber >1 && randomNumber<=2){
+         ComputerChoice ='Ball';
+        // console.log('Computer choice is ball');
+    }
+    else{
+         ComputerChoice = 'stump';
+        // console.og('Computer choice is stump');
+    }
+    //console.log(`Computer choice is ${ComputerChoice}`);
+
+     resultMsg;
+    if(ComputerChoice ==='stump'){
+        resultMsg = 'User won'
+    }
+    else if(ComputerChoice ==='Ball'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice ==='bat'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen ball.Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    
+    
+    
+    "class="b" id ="Ball">Ball</button>
+    <button onclick="
+    console.log('you have chosen stump');
+     randomNumber = Math.random() *3;
+     ComputerChoice;
+    if(randomNumber >0 && randomNumber<=1){
+         ComputerChoice = 'Bat';
+    }
+    else if(randomNumber >1 && randomNumber<=2){
+         ComputerChoice ='Ball';
+        // console.log('Computer choice is ball');
+    }
+    else{
+         ComputerChoice = 'stump';
+        // console.og('Computer choice is stump');
+    }
+    //console.log(`Computer choice is ${ComputerChoice}`);
+
+     resultMsg;
+    if(ComputerChoice ==='bat'){
+        resultMsg = 'User won'
+    }
+    else if(ComputerChoice ==='stump'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice ==='Ball'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen Stump.Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    
+    
+    
+    " class="b" id ="stump">Stump</button>
+    
+    <Script>
+        function generatecomputerchoice(){
+            
+        }
+    </Script>
+</body>
+</html>
