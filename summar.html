@@ -1,124 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Bat Ball Stump Game</title>
-  <style>
-    body {
-      text-align: center;
-      background-image: url('stad.jpg');
-      background-size: cover;
-      background-position: center;
-      font-family: Arial, sans-serif;
-      color: white;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat Ball Stump game</title>
+    <style>
+        body{
+            text-align: center;
+            background-image: url(stad.jpg);
+            background-size: cover;
+        }
+        h1{
+            margin: 250px;
+            padding :20px;
+            font-size: 52px;
+            font-style: italic;
+            text-decoration: underline double;
 
-    h1 {
-      margin-top: 100px;
-      font-size: 48px;
-      font-style: italic;
-      text-decoration: underline double;
-    }
+        } 
+        
+        h2{
+          font-size: 30px;
+        }
 
-    h2 {
-      font-size: 28px;
-      margin-bottom: 40px;
-    }
 
-    .game-btn {
-      position: relative;
-      width: 160px;
-      height: 160px;
-      margin: 20px;
-      border: none;
-      cursor: pointer;
-      background-size: cover;
-      background-position: center;
-      font-size: 24px;
-      font-weight: bold;
-      color: white;
-      z-index: 1;
-      transition: transform 0.2s ease;
-    }
 
-    .game-btn::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-color: rgba(0, 0, 0, 0.4); /* dark overlay for readability */
-      z-index: 0;
-    }
+        .b{
+            font-size :52px;
+            padding:25px;
+            margin:25px;
+        }
 
-    .game-btn span {
-      position: relative;
-      z-index: 1;
-    }
+        #bat{
+            background-image: url(bat.jpg);
+            background-size: cover;
+            
+        }
 
-    .game-btn:hover {
-      transform: scale(1.05);
-    }
+        #Ball{
+            background-image:url(ball.jpg);
+            background-size: cover;
+        }
 
-    #bat {
-      background-image: url('bat.jpg');
-    }
-
-    #ball {
-      background-image: url('ball.jpg');
-    }
-
-    #stump {
-      background-image: url('cricket-stump.jpg');
-    }
-  </style>
+        #stump{
+            background-image: url(cricket-stump.jpg);
+            background-size: cover;
+        }
+    </style>
 </head>
 <body>
-  <h1>Bat Ball Stump Game</h1>
-  <h2>Choose one:</h2>
+    <h1>Bat Ball Stump game</h1>
 
-  <button class="game-btn" id="bat" onclick="playGame('Bat')"><span>Bat</span></button>
-  <button class="game-btn" id="ball" onclick="playGame('Ball')"><span>Ball</span></button>
-  <button class="game-btn" id="stump" onclick="playGame('Stump')"><span>Stump</span></button>
-
-  <script>
-
-    let score = {
-      win:0,
-      lost:0,
-      tie:0,
-      displayScore: function(){
-        return `Won:${score.win},
-      Lost:${score.lost}
-      Tie:${score.tie}`
-      }
-    };
-    function playGame(userChoice) {
-      const choices = ['Bat', 'Ball', 'Stump'];
-      const computerChoice = choices[Math.floor(Math.random() * 3)];
-
-      let resultMsg = '';
-
-      if (userChoice === computerChoice) {
-        score.tie++;
-        resultMsg = "It's a tie!";
-      } else if (
-        (userChoice === 'Bat' && computerChoice === 'Ball') ||
-        (userChoice === 'Ball' && computerChoice === 'Stump') ||
-        (userChoice === 'Stump' && computerChoice === 'Bat')
-      ) {
-        score.win += 1;
-        resultMsg = "You won!";
-      } else {
-        score.lost+=1;
-        resultMsg = "Computer won!";
-      }
-
-      alert(`You chose ${userChoice}.\nComputer chose ${computerChoice}.\n${resultMsg}
-      
- 
-      ${score.displayScore()}`);
-      console.log(score);
+    <h2>Choose the one???</h2>
+    <button onclick="
+    console.log('you have chosen bat');
+    let randomNumber = Math.random() * 3;
+    let ComputerChoice;
+    if(randomNumber > 0 && randomNumber <= 1){
+         ComputerChoice = 'Bat';
     }
-  </script>
+    else if(randomNumber > 1 && randomNumber <= 2){
+         ComputerChoice ='Ball';
+    }
+    else{
+         ComputerChoice = 'Stump';
+    }
+
+    let resultMsg;
+    if(ComputerChoice === 'Ball'){
+        resultMsg = 'User won';
+    }
+    else if(ComputerChoice === 'Bat'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice === 'Stump'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen Bat. Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    " class="b" id ="bat">Bat</button>
+
+    <button onclick="
+    console.log('you have chosen ball');
+    let randomNumber = Math.random() * 3;
+    let ComputerChoice;
+    if(randomNumber > 0 && randomNumber <= 1){
+         ComputerChoice = 'Bat';
+    }
+    else if(randomNumber > 1 && randomNumber <= 2){
+         ComputerChoice = 'Ball';
+    }
+    else{
+         ComputerChoice = 'Stump';
+    }
+
+    let resultMsg;
+    if(ComputerChoice === 'Stump'){
+        resultMsg = 'User won';
+    }
+    else if(ComputerChoice === 'Ball'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice === 'Bat'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen ball. Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    " class="b" id ="Ball">Ball</button>
+
+    <button onclick="
+    console.log('you have chosen stump');
+    let randomNumber = Math.random() * 3;
+    let ComputerChoice;
+    if(randomNumber > 0 && randomNumber <= 1){
+         ComputerChoice = 'Bat';
+    }
+    else if(randomNumber > 1 && randomNumber <= 2){
+         ComputerChoice = 'Ball';
+    }
+    else{
+         ComputerChoice = 'Stump';
+    }
+
+    let resultMsg;
+    if(ComputerChoice === 'Bat'){
+        resultMsg = 'User won';
+    }
+    else if(ComputerChoice === 'Stump'){
+        resultMsg = 'It is a tie';
+    }
+    else if(ComputerChoice === 'Ball'){
+        resultMsg = 'computer has won';
+    }
+    
+    alert(`You have chosen Stump. Computer choice is ${ComputerChoice} and ${resultMsg}`);
+    " class="b" id ="stump">Stump</button>
+    
+    <script>
+        function generatecomputerchoice(){
+            
+        }
+    </script>
 </body>
 </html>
